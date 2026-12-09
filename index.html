@@ -7,8 +7,8 @@
   <meta name="description" content="Pesiki — одежда, лежанки и аксессуары для собак. Именные адресники, тарелки и лежанки на заказ в Минске.">
   <title>Pesiki — одежда, лежанки и аксессуары для собак</title>
   <link rel="preload" href="assets/fonts/montserrat-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=montserrat">
-  <script src="site.js?v=selection-delivery" defer></script>
+  <link rel="stylesheet" href="styles.css?v=delivery-smooth">
+  <script src="site.js?v=delivery-natural" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Перейти к содержанию</a>
@@ -26,26 +26,16 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
+      <h1 id="hero-title">Pesiki<span class="brand-dot" aria-hidden="true">.</span> — всё для вашего любимого питомца</h1>
       <figure class="hero-photo">
-        <div class="hero-poster-brand" role="img" aria-label="Логотип Pesiki">
-          <img class="brand-icon" src="assets/tima-mark.png" alt="" width="512" height="408">
-          <span class="brand-lettering" aria-hidden="true">Pesiki<span class="brand-dot">.</span></span>
-        </div>
-        <div class="hero-poster-portrait">
-          <img src="assets/pesiki-hero-pair.webp" alt="Две таксы, чёрно-подпалая и рыже-белая, смотрят в камеру" fetchpriority="high" width="1402" height="1122">
-        </div>
+        <img src="assets/pesiki-hero-pair.webp" alt="Две таксы, чёрно-подпалая и рыже-белая, смотрят в камеру" fetchpriority="high" width="1402" height="1122">
       </figure>
-      <div class="shell hero-copy">
-        <p class="eyebrow">Товары для собак</p>
-        <h1 id="hero-title">Pesiki<span class="brand-dot" aria-hidden="true">.</span> — всё для вашего любимого питомца</h1>
-        <a class="button button-dark hero-button" href="#catalog">Перейти в каталог</a>
-      </div>
+      <a class="button button-dark hero-button" href="#catalog">Перейти в каталог</a>
     </section>
 
     <section class="shell section catalog" id="catalog" aria-labelledby="catalog-title">
       <div class="section-head">
         <h2 id="catalog-title">Каталог</h2>
-        <p>Для прогулок, игр и отдыха дома</p>
       </div>
       <div class="categories">
         <a class="category" href="#selection" data-category="bowls">
@@ -72,28 +62,29 @@
     </section>
 
     <section class="shell section first-days" id="first-days" aria-labelledby="first-days-title">
-      <div class="feature feature-blue">
-        <div class="feature-copy">
-          <p class="eyebrow">Первые дни вместе</p>
-          <h2 id="first-days-title">К появлению<br>собаки дома</h2>
-          <p>Первые дни вместе — знакомство с домом, новые привычки и первые прогулки. Собрали вещи, с которых удобно начать: миски, лежанку, именной адресник и аксессуары.</p>
-          <a class="button button-dark" href="#selection" data-category="first-days">Смотреть подборку</a>
-        </div>
-        <div class="feature-media"><img class="feature-image" src="assets/first-days-leash-clean.webp" alt="Такса в жёлтом ошейнике держит поводок в зубах" width="1086" height="1449" loading="lazy"></div>
+      <header class="first-days-heading">
+        <h2 id="first-days-title">К появлению собаки дома</h2>
+      </header>
+      <figure class="first-days-photo">
+        <img src="assets/first-days-leash-clean.webp" alt="Такса в жёлтом ошейнике держит поводок в зубах" width="1086" height="1449" loading="lazy">
+      </figure>
+      <div class="first-days-copy">
+        <p>Первые дни вместе, знакомство с домом, новые привычки и первые прогулки. В нашей подборке мы собрали всё, с чего вам будет удобно начать с вашим новым членом семьи.</p>
+        <a class="button button-dark" href="#selection" data-category="first-days">Смотреть подборку</a>
       </div>
     </section>
 
-    <section class="shell section personalization" id="address-tag" aria-labelledby="tag-title">
-      <figure class="tag-picture">
-        <img src="assets/custom-tag-tokio.webp" alt="Адресник в виде косточки с надписью TOKIO на ошейнике собаки" width="736" height="1104" loading="lazy">
-      </figure>
-      <div class="personalization-copy">
-        <h2 id="tag-title">Адресник с любимым именем</h2>
-        <p>Выберите адресник и укажите имя питомца. Хотите особую форму, цвет или надпись? Расскажите нам об этом в заявке.</p>
-        <div class="button-row">
-          <button class="button button-dark" type="button" data-product="tag">Выбрать адресник</button>
-          <a class="text-link" href="#order" data-order="tag">Обсудить заказ</a>
-        </div>
+    <section class="shell section tag-section" id="address-tag" aria-labelledby="tag-title">
+      <div class="section-head">
+        <h2 class="tag-heading" id="tag-title">Адресник с любимым именем</h2>
+      </div>
+      <div class="tag-gallery">
+        <figure class="tag-gallery-photo"><img src="assets/name-tag-tokio.jpg" alt="Адресник-косточка с именем TOKIO" width="736" height="1104" loading="lazy" style="object-position: center 70%"></figure>
+        <figure class="tag-gallery-photo"><img src="assets/name-tag-luna.jpg" alt="Золотистый адресник-сердечко с именем Luna" width="736" height="736" loading="lazy"></figure>
+        <figure class="tag-gallery-photo"><img src="assets/name-tag-rubi.jpg" alt="Адресник с именем RUBI на коричневом ошейнике" width="736" height="920" loading="lazy" style="object-position: center 75%"></figure>
+        <figure class="tag-gallery-photo"><img src="assets/name-tag-gold.jpg" alt="Золотистый адресник-косточка на рыжей собаке" width="1143" height="1428" loading="lazy" style="object-position: center 74%"></figure>
+        <figure class="tag-gallery-photo"><img src="assets/name-tag-chloe.jpg" alt="Адресник-сердечко с именем Chloe" width="736" height="1105" loading="lazy" style="object-position: center 85%"></figure>
+        <button class="button button-dark tag-gallery-action" type="button" data-product="tag">Выбрать адресник</button>
       </div>
     </section>
 
@@ -104,7 +95,7 @@
         </figure>
         <div class="feature-copy">
           <h2 id="walk-title">Соберите комплект для прогулки</h2>
-          <p>Начните с того, что пригодится вашей собаке на улице. Откройте вещь, чтобы узнать, какие детали нужно уточнить при заказе.</p>
+          <p>Начните с того, что пригодится вашей собаке на улице.</p>
           <ul class="walk-links">
             <li><button type="button" data-product="clothing">Одежда для прогулок</button></li>
             <li><button type="button" data-product="harness">Шлейки и амуниция</button></li>
@@ -116,8 +107,7 @@
 
     <section class="shell section selection" id="selection" aria-labelledby="selection-title">
       <div class="section-head">
-        <h2 id="selection-title">Выбор Pesiki</h2>
-        <p>Вещи на каждый день</p>
+        <h2 id="selection-title"><span>Выбор Pesiki</span><span class="brand-dot" aria-hidden="true">.</span></h2>
       </div>
       <div class="filters" aria-label="Фильтр витрины">
         <button type="button" data-category="all" aria-pressed="true">Все товары</button>
@@ -137,13 +127,19 @@
     </section>
 
     <section class="shell section about" id="about" aria-labelledby="about-title">
-      <div class="about-copy">
-        <h2 id="about-title">Мы — Pesiki</h2>
-        <p>Мы подбираем и изготавливаем вещи для жизни с собакой. Нам нравятся детали, которые делают вещь по-настоящему своей: имя на тарелке, знакомая кличка на адреснике, лежанка, в которой удобно устроиться после долгой прогулки.</p>
-        <p>Если сомневаетесь в размере или хотите заказать изделие по своим пожеланиям, расскажите нам о нём.</p>
-        <a class="button button-outline" href="#order">Задать вопрос</a>
+      <div class="section-head">
+        <h2 class="about-heading" id="about-title">Мы — Pesiki<span class="brand-dot" aria-hidden="true">.</span></h2>
       </div>
-      <img src="assets/about-dog-centered.webp" alt="Длинношёрстная такса держит мягкую игрушку" width="1448" height="1086" loading="lazy">
+      <div class="about-grid">
+        <figure class="about-tile about-photo"><img src="assets/about-dachshund-toy.jpg" alt="Длинношёрстная такса держит мягкую игрушку" width="1200" height="1492" loading="lazy" style="object-position: center 28%"></figure>
+        <div class="about-tile about-text"><h3>Почему выбирают Pesiki?</h3></div>
+        <figure class="about-tile about-photo"><img src="assets/about-dachshund-coat.jpg" alt="Светлая такса в бежевом комбинезоне" width="736" height="1104" loading="lazy"></figure>
+        <div class="about-tile about-text"><p>Создаём с любовью</p></div>
+        <div class="about-tile about-text"><p>Используем качественные материалы при изготовлении наших изделий</p></div>
+        <figure class="about-tile about-photo"><img src="assets/about-dachshund-blanket.jpg" alt="Такса тянет полосатый плед" width="720" height="720" loading="lazy"></figure>
+        <div class="about-tile about-text"><p>Мы подбираем и изготавливаем вещи для жизни с собакой</p></div>
+        <figure class="about-tile about-photo"><img src="assets/about-curly-dog.jpg" alt="Кудрявая собака лежит на диване с мягкой игрушкой" width="1200" height="1492" loading="lazy"></figure>
+      </div>
     </section>
 
     <section class="shell section delivery" id="delivery" aria-labelledby="delivery-title">
@@ -156,7 +152,12 @@
           <article><h3>Самовывоз в Минске</h3><p>Забрать заказ можно по адресу ул. Ленина, 10. Время выдачи согласуем при подтверждении.</p></article>
           <article><h3>Оплата и изготовление</h3><p>Оплата онлайн или при получении. На изготовление заказных изделий предусмотрено 10 дней.</p></article>
         </div>
-        <img class="delivery-photo" src="assets/delivery-pesiki-tail-dot.webp" alt="Далматин заглядывает в коробку с логотипом Pesiki и голубой точкой" width="1448" height="1086" loading="lazy">
+        <figure class="delivery-photo">
+          <picture>
+            <source media="(prefers-reduced-motion: reduce)" srcset="assets/delivery-dalmatian-upright.webp">
+            <img src="assets/delivery-dalmatian-poster.webp?v=natural" alt="Далматин у коробки с логотипом Pesiki и голубой точкой" width="1152" height="864" loading="lazy">
+          </picture>
+        </figure>
       </div>
     </section>
 
@@ -196,6 +197,8 @@
     </div>
   </footer>
 
+  <div class="product-preview" id="product-preview" aria-hidden="true"><img alt=""></div>
+
   <dialog class="detail" id="detail" aria-labelledby="detail-title">
     <div class="dialog-shell">
       <form method="dialog" class="dialog-close"><button type="submit" aria-label="Закрыть окно" class="close-button">×</button></form>
@@ -204,6 +207,7 @@
         <p class="eyebrow" id="detail-category"></p>
         <h2 id="detail-title"></h2>
         <p id="detail-description"></p>
+        <div class="detail-tag-photos" id="detail-tag-photos" role="group" aria-label="Примеры адресников" hidden></div>
         <div id="detail-help" hidden>
           <dl class="size-list">
             <div><dt>Спина</dt><dd>От основания шеи до основания хвоста.</dd></div>
